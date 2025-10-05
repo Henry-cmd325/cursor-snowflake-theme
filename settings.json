@@ -1,0 +1,125 @@
+{
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+        {
+            "scope": ["string"],
+            "settings": { "foreground": "#21c4e0fa" }
+        },
+        {
+            "scope": ["entity.name.tag", "meta.tag.sgml"],
+            "settings": { "foreground": "#42f1f7" }
+        },
+        {
+            "scope": ["entity.other.attribute-name"],
+            "settings": { "foreground": "#93acff" }
+        },
+        {
+            "scope": ["text.html.basic entity.other.attribute-name.html"],
+            "settings": { "foreground": "#7e61ff", "fontStyle": "italic" }
+        },
+        {
+            "scope": ["variable"],
+            "settings": { "foreground": "#6af7fc" }
+        },
+        {
+            "scope": ["entity.name.function"],
+            "settings": { "foreground": "#88aeff" }
+        },
+        {
+            "scope": ["support.function"],
+            "settings": { "foreground": "#88aeff" }
+        },
+        {
+            "scope": ["keyword", "storage.type", "storage.modifier"],
+            "settings": { "foreground": "#b8a4ff" }
+        },
+        {
+            "scope": ["constant.numeric", "constant.language", "constant.character"],
+            "settings": { "foreground": "#88aeff" }
+        },
+        {
+            "scope": ["comment", "punctuation.definition.comment"],
+            "settings": { "foreground": "#46464bcb", "fontStyle": "italic" }
+        },
+        {
+            "scope": ["entity.name.class", "entity.name.type"],
+            "settings": { "foreground": "#93acff" }
+        },
+        {
+            "scope": ["entity.name.method"],
+            "settings": { "foreground": "#88aeff" }
+        },
+        {
+            "scope": ["support.class", "support.type"],
+            "settings": { "foreground": "#93acff" }
+        },
+        {
+            "scope": ["variable.parameter"],
+            "settings": { "foreground": "#6af7fc" }
+        },
+        {
+            "scope": ["punctuation", "meta.brace", "meta.delimiter"],
+            "settings": { "foreground": "#cfd2d1" }
+        },
+        {
+            "scope": ["invalid"],
+            "settings": { "foreground": "#ffffff", "background": "#ff0000" }
+        },
+        {
+            "scope": ["meta.import", "keyword.control.import"],
+            "settings": { "foreground": "#b8a4ff" }
+        },
+        {
+            "scope": ["markup.bold"],
+            "settings": { "fontStyle": "bold" }
+        },
+        {
+            "scope": ["markup.italic"],
+            "settings": { "fontStyle": "italic" }
+        },
+        {
+            "scope": ["markup.underline"],
+            "settings": { "fontStyle": "underline" }
+        },
+        {
+            "scope": ["constant.other.color"],
+            "settings": { "foreground": "#21c4e0fa" }
+        },
+        {
+            "scope": ["entity.name.tag.css", "support.type.property-name.css"],
+            "settings": { "foreground": "#42f1f7" } 
+          },
+          {
+            "scope": ["entity.other.attribute-name.class.css", "entity.other.attribute-name.id.css"],
+            "settings": { "foreground": "#88a1f2", "fontStyle": "italic" }
+          },
+          {
+            "scope": ["entity.name.tag.reference.css", "entity.other.pseudo-class.css", "entity.other.pseudo-element.css"],
+            "settings": { "foreground": "#b8a4ff" }
+          },
+          {
+            "scope": ["support.type.property-name.css"],
+            "settings": { "foreground": "#cccccc" }
+          },
+          {
+            "scope": ["support.constant.property-value.css", "constant.numeric.css", "constant.other.color.rgb-value.css"],
+            "settings": { "foreground": "#88a1f2" } 
+          },
+          {
+            "scope": ["keyword.control.at-rule.css", "keyword.control.at-rule.media.css", "keyword.other.unit.css"],
+            "settings": { "foreground": "#b8a4ff" }
+          },
+          {
+            "scope": ["variable.parameter.url.css", "string.quoted.double.css", "string.quoted.single.css"],
+            "settings": { "foreground": "#21c4e0fa" }
+          },
+          {
+            "scope": [ "text.html" ],
+            "settings": { "foreground": "#cfd2d1" }
+            }
+        ]
+    },
+    "editor.fontVariations": true,
+    "workbench.iconTheme": "material-icon-theme",
+    "workbench.colorTheme": "Cursor Dark Midnight"
+}
