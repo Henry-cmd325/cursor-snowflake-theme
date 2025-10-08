@@ -1,37 +1,52 @@
-# ❄️ Tema “Snowflake” para Cursor
+❄️ "Snowflake" Theme for Cursor
 
-Este archivo reproduce el **tema Snowflake de VS Code** dentro del editor **Cursor**, ya que la extensión oficial no está disponible.  
-La configuración ajusta manualmente los colores de sintaxis mediante `editor.tokenColorCustomizations`.
+This file replicates the Snowflake theme from VS Code inside the Cursor editor, since the official extension is not available.
+The configuration manually adjusts syntax colors using editor.tokenColorCustomizations.
 
----
-
-## ⚙️ Instrucciones de instalación
-
-1. Abre **Cursor**.
-2. Ve a **Settings (⚙️)** → busca **Font Variation**.
-3. En el apartado **Font Variation**, haz clic en **Edit in settings.json**.
-4. Se abrirá tu archivo de configuración.
-5. **Pega el json dentro de el archivo setting.json:**
-6. **Guarda (Ctrl + S) y reinicia Cursor.**
-
-## 🧠 Notas
-
-- Si ya tienes configuraciones previas en tu `settings.json`, asegúrate de **fusionarlas** correctamente (no dupliques claves).  
-- Este tema está optimizado para **entornos oscuros** (`Cursor Dark Midnight`).  
-- Puedes ajustar cualquier color modificando los valores `foreground` o `background`.  
-- Compatible con todos los lenguajes que usen **TextMate Scopes** (JS, HTML, CSS, C#, Razor, etc).
 
 ---
 
-## 🧩 Resultado Visual
+⚙️ Installation Instructions
 
-✨ Código resaltado con tonos azulados y violetas.  
-🌑 Fondo oscuro neutro (de `Cursor Dark Midnight`).  
-💡 Tipografía moderna con variaciones activadas (`editor.fontVariations: true`).
+1. Open Cursor.
+
+
+2. Go to Settings (⚙️) → search for Font Variation.
+
+
+3. Under Font Variation, click Edit in settings.json.
+
+
+4. Your settings file will open.
+
+
+5. Paste the JSON into the settings.json file.
+
+
+6. Save (Ctrl + S) and restart Cursor.
+
+
+
+🧠 Notes
+
+If you already have existing settings in your settings.json, make sure to merge them properly (avoid duplicate keys).
+
+This theme is optimized for dark environments (Cursor Dark Midnight).
+
+
 
 ---
 
-**Autor:** Henry Canales
-**Versión:** 1.0  
-**Última actualización:** Octubre 2025  
-**Compatibilidad:** Cursor ≥ v0.45, VSCode compatible
+🧩 Visual Result
+
+✨ Code highlighted with bluish and violet tones.
+🌑 Neutral dark background (from Cursor Dark Midnight).
+💡 Modern typography with variations enabled (editor.fontVariations: true).
+
+
+---
+
+Author: Henry Canales
+Version: 1.0
+Last updated: October 2025
+Compatibility: Cursor ≥ v0.45, VSCode compatible
